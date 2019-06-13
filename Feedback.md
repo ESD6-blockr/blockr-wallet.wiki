@@ -2,6 +2,11 @@
 A user has the possibility to view and give feedback. Before a user can view or give feedback they need to be authenticated. To learn more about user authentication click [here](https://github.com/ESD6-blockr/blockr-wallet/wiki/Secure-login).
 
 ## Viewing Your Feedback
-When a authenticated user browses to the feedback page, the system will retrieve and present documents based on the public key from the user. The user then has the possibility to view all feedback received on a document by clicking on the document the user wishes to see. The system will then retrieve the feedback from the selected document by using the document ID and presents an overview of this feedback to the user. 
+When a authenticated user browses to the "View your Feedback" page, the system will retrieve and present documents based on the public key from the user. The user then has the possibility to view all feedback received on a document by clicking on the document the user wishes to see. The system will then retrieve the feedback from the selected document by using the document ID and presents an overview of this feedback to the user. 
 
 ## Giving Feedback
+When a authenticated user browses to the "Give Feedback" page, the system will retrieve and present all available documents to the user. The user is then able to select one of the documents. The system will show a download button to download the document, a feedback field to fill in feedback, and a "Post Feedback" button to submit the filled in feedback. 
+
+## Future Recommendations
+* Currently, users are only able to view feedback they received have on their own documents. It could be practical for users to view feedback they have given.
+* At this point in time every user is able to give feedback on all documents. There is no built-in functionality for grouping users together or restricting users to give feedback.
