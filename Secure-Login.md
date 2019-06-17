@@ -20,4 +20,4 @@ The elliptic js-library has a function that validates a given public key. This f
 
 **Future Recommendations**
 
-* Now the user only can supply a 32 byte key/password and that's of course not user-friendly. So the recommendation for the future is to add functionality that accepts a password of every length (something with padding?)
+* A checkbox that toggles between showing and hiding the passphrase while in the encrypt dialog.
