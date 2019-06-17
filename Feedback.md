@@ -7,6 +7,17 @@ When a authenticated user browses to the "View your Feedback" page, the system w
 ## Giving Feedback
 When a authenticated user browses to the "Give Feedback" page, the system will retrieve and present all available documents to the user. The user is then able to select one of the documents. The system will show a download button to download the document, a feedback field to fill in feedback, and a "Post Feedback" button to submit the filled in feedback. 
 
+## Current Situation vs Ideal Situation
+### Current
+
+### Ideal
+#### Viewing Feedback
+* User logs in with public/private keypair
+* System retrieves owned documents from the blockchain that the user uploaded, based on the public key.
+* User selects one of the documents
+* System retrieves the feedback of the selected document from the blockchain.
+* User can now see his/her gotten feedback for the selected document.
+
 ## Future Recommendations
 * Currently, users are only able to view feedback they received have on their own documents. It could be practical for users to view feedback they have given.
 * At this point in time every user is able to give feedback on all documents. There is no built-in functionality for grouping users together or restricting users to give feedback.
