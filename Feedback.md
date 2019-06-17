@@ -9,6 +9,9 @@ When a authenticated user browses to the "Give Feedback" page, the system will r
 
 ## Current Situation vs Ideal Situation
 ### Current
+Currently giving and viewing feedback is mocked in a local .json file. When a document is uploaded to the IPFS network, the document hash is written to this .json file.
+
+In order to upload and download documents from the IPFS network it is required to run an instance of the 'blockr-ipfs-api'. 
 
 ### Ideal
 #### Viewing Feedback
@@ -17,6 +20,14 @@ When a authenticated user browses to the "Give Feedback" page, the system will r
 * User selects one of the documents
 * System retrieves the feedback of the selected document from the blockchain.
 * User can now see his/her gotten feedback for the selected document.
+
+#### Giving Feedback
+* User logs in with public/private keypair
+* System retrieves documents from the blockchain that the user has been permitted review, based on the public key.
+* User selects the document it wants to review and downloads it.
+* System downloads the document using the hash and the ipfs network.
+* User writes the feedback and presses the button 'Post Feedback'.
+* System adds the feedback to the blockchain.
 
 ## Future Recommendations
 * Currently, users are only able to view feedback they received have on their own documents. It could be practical for users to view feedback they have given.
